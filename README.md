@@ -5,13 +5,15 @@
 Question 6 of Aouichaoui, Buchała and Garcia (arXiv:2606.12865v1, §6, p. 17) has a negative answer: the two Penrose products of their example cannot be orthogonal projections in one inner product. More generally, for every integer m≥1 and every finite-dimensional m-partial isometry, we characterize when the prescribed generalized inverse is Moore–Penrose in some inner product. The criterion is mA*A≤I, with an equality condition, where A is the component from the initial space into the kernel. In rank one it always holds for odd m; for even m we give the sharp cutoff.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25251269](https://doi.org/10.5281/zenodo.25251269)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25251268](https://doi.org/10.5281/zenodo.25251268)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [abg-common-inner-product](https://mathesis-omega-research.apps.chrono-ai.fun/papers/abg-common-inner-product?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/abg-common-inner-product?version=2
+Haobo Ma, Wenlin Zhang (2026). A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia. Mathesis, version 2. https://doi.org/10.5281/zenodo.25251269
 
 ## Statement progress
 
