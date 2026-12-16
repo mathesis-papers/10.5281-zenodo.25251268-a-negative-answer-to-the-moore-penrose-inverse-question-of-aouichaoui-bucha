@@ -1,0 +1,300 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\hypersetup{pdftitle={A negative answer to the Moore--Penrose inverse question of Aouichaoui, Bucha\l a and Garcia},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={m-partial isometries and common inner products, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\C}{\mathbb C}
+\title{A negative answer to the Moore--Penrose inverse\\
+question of Aouichaoui, Bucha\l a and Garcia}
+\author{Haobo Ma$^{1}$ \qquad Wenlin Zhang$^{2,1}$\\[3pt]
+\small $^1$ChronoAI Pte Ltd, Singapore\\
+\small $^2$National University of Singapore, Singapore}
+\date{15 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Question~6 of Aouichaoui, Bucha\l a and Garcia
+(\href{https://arxiv.org/pdf/2606.12865v1\#page=17}{arXiv:2606.12865v1},
+\S6, p.~17) has a negative answer: the two Penrose products of their example
+cannot be orthogonal projections in one inner product. More generally, for
+every integer $m\ge1$ and every finite-dimensional $m$-partial isometry,
+we characterize when the prescribed generalized inverse is Moore--Penrose
+in some inner product. The criterion is $mA^*A\le I$, with an equality
+condition, where $A$ is the component from the initial space into the kernel.
+In rank one it always holds for odd $m$; for even $m$ we give the sharp cutoff.
+\end{abstract}
+
+\section{Two projections and one inner product}
+Let $T$ be a bounded operator on a complex Hilbert space $H$, and let $T^*$
+denote its original adjoint. Following \cite[\S2]{abg}, $T$ is a
+\emph{$2$-partial isometry} if
+\[
+ T\beta_2(T)=0,\qquad \beta_2(T)=I-2T^*T+(T^*)^2T^2.
+\]
+Aouichaoui, Bucha\l a and Garcia pose the following question
+\cite[Question~6, p.~17]{abg}.
+\begin{quote}
+\textquotedblleft If $T$ is a $2$-partial isometry, is $2T^*-T^{*2}T$ the
+Moore--Penrose inverse of $T$ with respect to some inner product?\textquotedblright
+\end{quote}
+The answer is no, even on $\C^2$. Write $S=2T^*-(T^*)^2T$ and
+keep $S$ fixed. By \cite[Lemmas 2.1 and 2.8]{abg}, $TST=T$, $STS=S$
+and $Q=ST$ is the orthogonal projection onto $(\ker T)^\perp$.
+The remaining Penrose equations \cite[Theorem~1]{pen} require both
+$P=TS$ and $Q$ to be self-adjoint in the same inner product.
+An idempotent alone poses no difficulty since one can declare its
+range and kernel orthogonal. Theorem~\ref{crit} characterizes simultaneous
+orthogonality for the prescribed inverse of every order $m\ge1$ in finite dimensions.
+
+Take the authors' example immediately before Question~6, with
+$a>0$ and $a^2=(1+\sqrt5)/2$. Since $a^4=a^2+1$, multiplication gives
+\[
+ T=\begin{pmatrix}a&0\\1&0\end{pmatrix},\quad
+ S=\begin{pmatrix}a(1-a^2)&2\\0&0\end{pmatrix},\quad
+ Q=\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad
+ P=\begin{pmatrix}-1&2a\\a(1-a^2)&2\end{pmatrix}.
+\]
+Indeed $I-Q=\beta_2(T)$ and $T(I-Q)=0$. The authors observe that $P$
+fails to be self-adjoint in the original inner product. To exclude
+\emph{every} inner product, note that self-adjointness of $Q$ forces
+the coordinate vectors to be orthogonal. If their squared lengths are
+$p,q>0$, self-adjointness of $P$ then gives
+\[
+                 2ap=a(1-a^2)q.
+\]
+The two sides have opposite signs.
+
+Simultaneous symmetrization of real $2\times2$ matrices has a familiar
+off-diagonal sign condition; see Dai \cite[Theorem~1 and Remark~2]{dai}
+and Laskawiec \cite[Theorems~4.1 and~5.2]{lask} for the irreducible case.
+For weighted generalized inverses, Corach and Maestripieri
+\cite[Theorem~3.1]{cm} characterize existence when two positive weights
+are given and the inverse is to be chosen. Here the prescribed inverse
+is fixed, and we seek one common positive form. The next theorem uses
+its defining polynomial to give an explicit criterion in every order,
+including the equality case.
+
+\section{An exact criterion for every order}
+Suppose now that $\dim H<\infty$. Write $K=\ker T$, $X=K^\perp$ and
+let $F$ be the original orthogonal projection onto $K$, with $Q=I-F$.
+As in \cite[Example~2.4]{abg}, consider the two components of
+$T$ on $X$,
+\[
+                  A=FT|_X:X\longrightarrow K,\qquad
+                  B=QT|_X:X\longrightarrow X.
+\]
+For an integer $m\ge1$, an $m$-partial isometry satisfies
+$T\beta_m(T)=0$, where
+\[
+ \beta_m(T)=\sum_{k=0}^m(-1)^{m-k}\binom mk(T^*)^kT^k.
+\]
+Its prescribed inverse and the corresponding products are now
+\[
+ S_m=\sum_{k=1}^m(-1)^{k-1}\binom mk(T^*)^kT^{k-1},\qquad
+ P=TS_m,\qquad Q=S_mT.
+\]
+Lemmas~2.1 and 2.8 of \cite{abg} again give $TS_mT=T$, $S_mTS_m=S_m$
+and $Q=I-F$. All stars remain those of the original inner product.
+
+\begin{theorem}\label{crit}
+Let $m\ge1$ and let $T$ be an $m$-partial isometry on a finite-dimensional
+complex Hilbert space. The operator $S_m$ is its Moore--Penrose
+inverse in some inner product if and only if, for every $x\in X$,
+\begin{equation}\label{test}
+ m\norm{Ax}^2\le \norm{x}^2,\qquad
+ m\norm{Ax}^2=\norm{x}^2\ \Longrightarrow\ Bx=0 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Suppose $P$ and $Q$ are orthogonal projections in an inner product $g$.
+Then $F$ is also orthogonal in $g$. Since $TF=0$, only the first summand
+of $S_mF$ survives, so $S_mF=mT^*F$. Hence for $x\in X$,
+\[
+                   PFTx=mTT^*FTx=mT A^*Ax ,
+\]
+where $T^*FTx$ lies in $X$ and equals $A^*Ax$.
+For a nonzero eigenvector $x$ of $mA^*A$ with eigenvalue $\lambda$,
+$y=Tx\ne0$ satisfies $Py=y$ and $PFy=\lambda y$. Thus
+\[
+      \lambda\,g(y,y)=g(PFy,y)=g(Fy,y)=g(Fy,Fy)\le g(y,y).
+\]
+This bounds every eigenvalue by one. The spectral theorem in the original
+inner product now gives the inequality in \eqref{test}, with equality exactly on
+$\ker(I_X-mA^*A)$. For such $x$, equality above gives
+$g((I-F)y,(I-F)y)=0$, so $Bx=0$.
+
+Conversely, put
+\[
+ W=\sum_{k=1}^m(-1)^{k-1}\binom mk(T^*)^{k-1}T^{k-1}.
+\]
+This operator is self-adjoint and $S_m=T^*W$. Every summand after $mI$
+vanishes on $K$ and has range in $X$, so $WQ=QW$. Consequently
+\[
+       WP=WTT^*W=P^*W,\qquad WQ=QW,\qquad T^*WT=Q.
+\]
+Thus $W$ already makes both products symmetric. To obtain positivity,
+first restrict the form to $L=K+\ran T$. For $k\in K$ and $x\in X$,
+use $Wk=mk$, $T^*WT=Q$ and $FTx=Ax$ to complete the square,
+\begin{equation}\label{square}
+ \langle W(k+Tx),k+Tx\rangle
+     = m\norm{k+Ax}^2 + \norm{x}^2-m\norm{Ax}^2.
+\end{equation}
+Indeed the three terms before completion are $m\norm{k}^2$,
+$2m\operatorname{Re}\langle k,Ax\rangle$ and $\norm{x}^2$.
+By \eqref{test} the right side is nonnegative. If it vanishes, then
+$k=-Ax$ and $Bx=0$, so $k+Tx=0$. This proves positivity on $L$.
+
+Let $E$ project orthogonally onto $L^\perp$ in the original inner product.
+Then $EP=P^*E=0$ and $EQ=QE=E$, since $\ran P=\ran T$ and $K\subset L$.
+Consequently $G=W+tE$ preserves both symmetries. For large $t>0$ it is
+positive definite. Otherwise there are unit vectors $u_n$ with
+$\langle Wu_n,u_n\rangle+n\norm{Eu_n}^2\le0$. Then
+$\norm{Eu_n}^2\le\norm W/n$, and compactness gives a subsequence
+converging to a unit vector in $L$ on which the form is nonpositive.
+This contradiction proves that $g(u,v)=\langle Gu,v\rangle$ works.
+For $T=0$ the condition is vacuous and $S_m=0$ satisfies all four equations.
+\end{proof}
+
+\section{Rank one and the related questions}
+A rank-one matrix $T$ on $\C^n$, $n\ge2$, has, in an orthonormal
+basis, the form
+\[
+ T=\begin{pmatrix}a&0\\ b&0\end{pmatrix}\oplus 0,\qquad
+ a\in\C,\quad b\ge0,\quad r=\norm T^2=|a|^2+b^2>0 .
+\]
+Indeed, take a unit vector spanning $X$ first and choose the second
+along the component of its image in $K$ when this component is nonzero.
+As $T^2=aT$, the $2$-partial isometry condition becomes
+$1-2r+|a|^2r=0$ \cite[Remark~2.6]{abg}.
+
+\begin{corollary}\label{rank}
+A rank-one $2$-partial isometry admits the prescribed inverse in some
+inner product exactly when $r<2$.
+\end{corollary}
+\begin{proof}
+Here $|a|^2=2-1/r$, so $r\ge1/2$ and $b^2=(r-1)^2/r$. Thus
+\[
+                  1-2b^2=(2-r)(2r-1)/r .
+\]
+Theorem~\ref{crit} admits equality only if $a=0$. This includes $r=1/2$
+(the square-zero case) and excludes $r=2$.
+\end{proof}
+
+For any integer $m\ge1$ put
+\[
+ h_m(t)=\sum_{k=1}^m(-1)^{k-1}\binom mk t^{k-1}.
+\]
+Since $T^k=a^{k-1}T$, the $m$-partial isometry condition is equivalent
+to $r h_m(|a|^2)=1$.
+For $t=|a|^2>0$, the binomial theorem gives
+\begin{equation}\label{rankformula}
+ h_m(t)=\frac{1-(1-t)^m}{t},\qquad
+ b^2=\frac{t(1-t)^m}{1-(1-t)^m}.
+\end{equation}
+At $t=0$, $h_m(0)=m$ and $b^2=1/m$. The requirements $h_m(t)>0$
+and $b^2\ge0$ give $0\le t\le1$ for odd $m$, and $0\le t<2$
+for even $m$, including $t=1$ with $b=0$.
+
+\begin{corollary}\label{parity}
+For a rank-one $m$-partial isometry, $S_m$ is Moore--Penrose in some
+inner product if and only if $mb^2<1$ or $a=0$.
+For odd $m$ this always holds. For even $m$ it holds exactly when
+$0\le t<\tau_m$, where $\tau_m$ is the unique root in $(1,2)$ of
+\begin{equation}\label{cutoff}
+                 (1+m\tau_m)(\tau_m-1)^m=1.
+\end{equation}
+\end{corollary}
+\begin{proof}
+On the one-dimensional $X$, the squared norms of $A$ and $B$ are $b^2$
+and $t$. Theorem~\ref{crit} gives $mb^2\le1$, with equality permitted
+only if $a=0$. At $t=0$ one indeed has $mb^2=1$.
+For $t>0$, equation~\eqref{rankformula} gives
+\[
+ 1-mb^2=\frac{1-(1+mt)(1-t)^m}{1-(1-t)^m}.
+\]
+The denominator is positive throughout the allowable range. On $(0,1)$,
+$f(t)=(1+mt)(1-t)^m$ decreases from $1$ to $0$, since
+$f'(t)=-m(m+1)t(1-t)^{m-1}<0$. At $t=1$ the numerator is $1$.
+For even $m$, on $(1,2)$ the function $(1+mt)(t-1)^m$ is strictly
+increasing from $0$ to $1+2m$, hence crosses $1$ exactly once.
+At that root $a\ne0$, so equality is excluded. For $m=2$, the root
+is $\tau_2=3/2$ and $r=1/(2-t)$, recovering Corollary~\ref{rank}.
+\end{proof}
+
+\paragraph{Questions 1 and 5 of \cite[\S6]{abg}.}
+For fixed $n\ge2$, rank-one matrices are similar precisely when their
+traces $a$ agree. Indeed, if $a\ne0$ the range and kernel split the
+space, and if $a=0$ there is a single Jordan block of size two and
+the other blocks have size one. Hence a rank-one matrix of trace $a$
+is similar to an $m$-partial isometry exactly when
+$h_m(|a|^2)>0$ and $|a|^2h_m(|a|^2)\le1$. Equivalently,
+$|a|\le1$ for odd $m$ and $|a|<\sqrt2$ for even $m$.
+These are the rank-one consequences of the spectral bounds and examples
+in \cite[Theorem~4.2 and Examples~4.3--4.4]{abg}, with trace zero
+realized in \cite[Example~2.3]{abg}. The conditions allow
+$b^2=1/h_m(|a|^2)-|a|^2$ and are necessary by the same formula.
+
+For the prescribed inverse, only $mT^*$ contributes off the diagonal.
+The sole nonzero row is
+$(c,mb,0,\ldots,0)$, where $ca=1-mb^2$ by $S_mT=Q$ and $c=0$
+if $a=0$ since then $T^2=0$.
+Thus $S_m$ is an $m$-partial isometry exactly when
+$(|c|^2+m^2b^2)h_m(|c|^2)=1$, and the similarity test uses $c$
+in place of $a$. For $m=2$, $r=25$, take $a=7/5$, $b=24/5$.
+Then $c=\bar a(2-r)=-161/5$ and $h_2(|c|^2)<0$.
+Even similarity can therefore fail. The higher-rank classifications in
+Questions~1 and~5 are outside these rank-one tests. Questions~2--4
+require different information; the source already settles Question~4
+for $m=3$ in Theorem~4.10(b).
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/0870b51c90b574bac55a680aa6a5540082d3bed3/D5/S3/Quantum/MatrixAnalysis/MPartialIsometryCommonMetricInverseRefutation.lean}{Lean source},
+\texttt{family\_refutes} rules out a common inner product for real
+$a=\sqrt{2-1/r}$, $b=(r-1)/\sqrt r$ and every $r\ge2$ on $\C^2$.
+The theorem \texttt{result} takes $r=25$ to negate the universal
+assertion. The criterion for all $m$, the parity cutoff and the rank-one tests above
+are written proofs. The accompanying exact-arithmetic program checks
+their scalar identities on its stated finite rational grid.
+
+\begin{thebibliography}{9}
+\bibitem{abg} M.~A. Aouichaoui, M. Bucha\l a and S.~R. Garcia,
+\emph{On $m$-partial isometries: spectra, weighted shifts, and similarity},
+\href{https://arxiv.org/abs/2606.12865v1}{arXiv:2606.12865v1} (11 June 2026).
+\bibitem{pen} R. Penrose, \emph{A generalized inverse for matrices},
+Proc. Cambridge Philos. Soc. \textbf{51} (1955), 406--413.
+\href{https://doi.org/10.1017/S0305004100030401}{doi:10.1017/S0305004100030401}.
+\bibitem{dai} X.~Dai, \emph{A criterion of simultaneously symmetrization and
+spectral finiteness for a finite set of real $2$-by-$2$ matrices},
+\href{https://arxiv.org/abs/1111.2108v1}{arXiv:1111.2108v1} (9 November 2011).
+\bibitem{lask} P.~Laskawiec, \emph{Partial classification of spectrum maximizing
+products for pairs of $2\times2$ matrices},
+\href{https://arxiv.org/abs/2406.16680v2}{arXiv:2406.16680v2}
+(24 June 2024; revised 30 April 2025).
+\bibitem{cm} G.~Corach and A.~Maestripieri, \emph{Weighted generalized inverses,
+oblique projections and least squares problems},
+\href{https://arxiv.org/abs/math/0509329v1}{arXiv:math/0509329v1}
+(14 September 2005).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}

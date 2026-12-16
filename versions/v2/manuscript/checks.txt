@@ -1,0 +1,6 @@
+Exact integer arithmetic: m=1..12, q=1..30, p=0..3q, t=p/q.
+17100 parameter triples checked; 8550 satisfy the rank-one m-partial-isometry conditions.
+Binomial identity, allowable trace ranges, cutoff identity, odd-m positivity, and m=2 endpoints: PASS.
+The rational witness a=7/5, b=24/5 satisfies the defining and generalized-inverse equations: PASS.
+For this witness symmetry requires 336p=-3864q for positive squared axis lengths, which is impossible.
+These finite checks support the scalar calculations; the all-parameter statements have written proofs in the note.

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:abg-common-inner-product:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0870b51c90b574bac55a680aa6a5540082d3bed3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0870b51c90b574bac55a680aa6a5540082d3bed3/D5/S3/Quantum/MatrixAnalysis/MPartialIsometryCommonMetricInverseRefutation.lean"
+      },
+      "lineage": "collected:abg-common-inner-product:s1",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\ran": "\\operatorname{ran}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "abg-common-inner-product",
+      "scope": "in_scope",
+      "statement": "Let $m\\ge1$ and let $T$ be an $m$-partial isometry on a finite-dimensional\ncomplex Hilbert space. The operator $S_m$ is its Moore--Penrose\ninverse in some inner product if and only if, for every $x\\in X$,\n\\begin{equation}\n m\\norm{Ax}^2\\le \\norm{x}^2,\\qquad\n m\\norm{Ax}^2=\\norm{x}^2\\ \\Longrightarrow\\ Bx=0 .\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia",
+      "toolchain": null,
+      "version": 2,
+      "work": "abg-common-inner-product"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:abg-common-inner-product:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0870b51c90b574bac55a680aa6a5540082d3bed3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0870b51c90b574bac55a680aa6a5540082d3bed3/D5/S3/Quantum/MatrixAnalysis/MPartialIsometryCommonMetricInverseRefutation.lean"
+      },
+      "lineage": "collected:abg-common-inner-product:s2",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\ran": "\\operatorname{ran}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "abg-common-inner-product",
+      "scope": "in_scope",
+      "statement": "A rank-one $2$-partial isometry admits the prescribed inverse in some\ninner product exactly when $r<2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia",
+      "toolchain": null,
+      "version": 2,
+      "work": "abg-common-inner-product"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:abg-common-inner-product:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0870b51c90b574bac55a680aa6a5540082d3bed3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0870b51c90b574bac55a680aa6a5540082d3bed3/D5/S3/Quantum/MatrixAnalysis/MPartialIsometryCommonMetricInverseRefutation.lean"
+      },
+      "lineage": "collected:abg-common-inner-product:s3",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\ran": "\\operatorname{ran}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "abg-common-inner-product",
+      "scope": "in_scope",
+      "statement": "For a rank-one $m$-partial isometry, $S_m$ is Moore--Penrose in some\ninner product if and only if $mb^2<1$ or $a=0$.\nFor odd $m$ this always holds. For even $m$ it holds exactly when\n$0\\le t<\\tau_m$, where $\\tau_m$ is the unique root in $(1,2)$ of\n\\begin{equation}\n                 (1+m\\tau_m)(\\tau_m-1)^m=1.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia",
+      "toolchain": null,
+      "version": 2,
+      "work": "abg-common-inner-product"
+    }
+  ]
+}

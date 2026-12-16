@@ -1,0 +1,23 @@
+{
+  "abstract": "Question 6 of Aouichaoui, Buchała and Garcia (arXiv:2606.12865v1, §6, p. 17) has a negative answer: the two Penrose products of their example cannot be orthogonal projections in one inner product. More generally, for every integer m≥1 and every finite-dimensional m-partial isometry, we characterize when the prescribed generalized inverse is Moore–Penrose in some inner product. The criterion is mA*A≤I, with an equality condition, where A is the component from the initial space into the kernel. In rank one it always holds for odd m; for even m we give the sharp cutoff.",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/0870b51c90b574bac55a680aa6a5540082d3bed3/D5/S3/Quantum/MatrixAnalysis/MPartialIsometryCommonMetricInverseRefutation.lean",
+  "id": "abg-common-inner-product",
+  "license": "cc-by-4.0",
+  "problem_ids": [
+    "op-abg2606q6"
+  ],
+  "revision": 2,
+  "summary": "An exact common-inner-product criterion for the prescribed inverse of a finite-dimensional m-partial isometry, together with the sharp rank-one odd/even classification and tests for its inverse and similarity class.",
+  "title": "A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia",
+  "topic": "Question 6 of Aouichaoui, Buchała and Garcia on a prescribed Moore–Penrose inverse for 2-partial isometries"
+}
